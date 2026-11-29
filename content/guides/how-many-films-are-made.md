@@ -77,11 +77,4 @@ Cinema releases in the US and Canada recovered more slowly, from **406** in 2021
 Two things explain the gap. Digital tools made filmmaking cheaper everywhere, especially in middle-income countries. Streaming also created new demand: in 2025, streaming platforms spent more on content (about USD 42 billion) than the whole global box office earned (about USD 33 billion). Much of that content never reaches a cinema.
 
 The result is a split picture. More films exist than ever, but a smaller share of them gets a big-screen release in Hollywood's home market. Even the major studios released 97 films in 2025, against an average of 112 a year in 2011–2019.
-
-## Quick checklist for quoting these numbers
-
-1. Say which series you mean: films made worldwide, or films released in US and Canadian cinemas.
-2. Use bold figures as facts and **~** figures as "about".
-3. Expect revisions. Agencies update old years when better data arrives.
-4. Treat 2025 and 2026 as work in progress until the official numbers land.
-5. Remember that a film "made" in a year is not always a film you can see in a cinema that year.
+Love U Lexi.
