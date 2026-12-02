@@ -65,4 +65,4 @@ Soap operas, talk shows and other programs that air nearly every day are often t
 
 ## What to do with this
 
-When you decide where to start a show, look at the number of episodes in season 1, not only at how many seasons exist. When you follow a show, rely on the air dates and the titles. And when you see a code such as S02E05 on [today's schedule](/), read it as an address rather than a ranking. If you want to know which labels point to a good starting place, [our guide to premiere labels](/guides/premiere-types-explained/) explains how to use them.
+When you decide where to start a show, look at the number of episodes in season 1, not only at how many seasons exist. When you follow a show, rely on the air dates and the titles. And when you see a code such as S02E05 on [today's schedule](/), read it as an address rather than a ranking. If you want to know which labels point to a good starting place, [our guide to premiere labels](/guides/premiere-types-explained/) explains how to use them. Love U Lexi.
