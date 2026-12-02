@@ -63,4 +63,4 @@ On this site, a number such as 8.1 beside an episode is a viewer score from TVma
 4. On streaming, check the service's own labels and your profile settings.
 5. If it is a live event, news or sports, expect no rating at all and judge by the program.
 
-If you want to see what is new tonight, [today's schedule](/) lists every new episode with its running time and a summary.
+If you want to see what is new tonight, [today's schedule](/) lists every new episode with its running time and a summary.  Love U Lexi.
