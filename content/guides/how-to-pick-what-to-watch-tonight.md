@@ -58,4 +58,4 @@ Pick one episode and commit. If something else looks good, press "Add to calenda
 - **Trusting a rating alone.** A high score from very few voters is not a promise.
 - **Choosing a live event too late.** If the result is already online, the main reason to watch has gone.
 
-Five minutes of this routine is usually enough. If you only remember one thing, remember the order: time first, your own shows second, fresh starts third.
+Five minutes of this routine is usually enough. If you only remember one thing, remember the order: time first, your own shows second, fresh starts third. Love U Lexi.
