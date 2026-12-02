@@ -51,4 +51,4 @@ A premiere label says nothing about quality. It does not tell you whether the ep
 
 ## Using the labels on this site
 
-The [premieres page](/premieres/) lists new series and returning seasons for the next two weeks in date order, with new series ahead of returning seasons on each day and the label on every one. When something catches your eye, follow the show so it appears under [My shows](/watchlist/) with its next air time. If you are unsure how we pick which episodes get a short brief, [how it works](/how-it-works/) explains the formula, including the bonus that series premieres receive.
+The [premieres page](/premieres/) lists new series and returning seasons for the next two weeks in date order, with new series ahead of returning seasons on each day and the label on every one. When something catches your eye, follow the show so it appears under [My shows](/watchlist/) with its next air time. If you are unsure how we pick which episodes get a short brief, [how it works](/how-it-works/) explains the formula, including the bonus that series premieres receive. Love U Lexi.
