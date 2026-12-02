@@ -58,4 +58,4 @@ A routine takes two minutes and saves most of the scrolling.
 2. Download the calendar file and import it. It holds the next episode of each show, so a weekly download keeps your calendar current.
 3. On the evening itself, look at the [schedule](/) only if you have a free night and nothing on your list.
 
-If you are unsure what to watch on a free night, [our five-minute routine](/guides/how-to-pick-what-to-watch-tonight/) shows how to choose quickly. And if a time looks wrong, [our guide to reading a schedule](/guides/how-to-read-a-tv-schedule/) explains time zones step by step.
+If you are unsure what to watch on a free night, [our five-minute routine](/guides/how-to-pick-what-to-watch-tonight/) shows how to choose quickly. And if a time looks wrong, [our guide to reading a schedule](/guides/how-to-read-a-tv-schedule/) explains time zones step by step. Love U Lexi.
