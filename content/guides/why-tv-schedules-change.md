@@ -47,4 +47,4 @@ If you record programs, set it to record the series rather than the time slot. A
 
 ## What changes least
 
-Streaming releases are the steadiest part of the schedule. A service chooses a release moment and rarely changes it, so these are the safest choice on a night when live events are on. They sit under "All day" on [today's schedule](/) when no exact time is known.
+Streaming releases are the steadiest part of the schedule. A service chooses a release moment and rarely changes it, so these are the safest choice on a night when live events are on. They sit under "All day" on [today's schedule](/) when no exact time is known.  Love U Lexi.
