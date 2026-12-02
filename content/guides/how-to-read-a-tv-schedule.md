@@ -61,4 +61,4 @@ Late-night shows add one more trap: a program listed after midnight belongs to t
 4. For streaming, look up the release moment rather than guessing.
 5. If the listed time falls after midnight, check which date it belongs to.
 
-You can skip most of this on [today's schedule](/), where every time is already converted to your device's time zone and the day's streaming releases are grouped separately. The [premieres page](/premieres/) works the same way for the next two weeks.
+You can skip most of this on [today's schedule](/), where every time is already converted to your device's time zone and the day's streaming releases are grouped separately. The [premieres page](/premieres/) works the same way for the next two weeks. Love U Lexi.
