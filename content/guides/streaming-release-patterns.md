@@ -47,4 +47,4 @@ If you decide to wait, a little preparation goes a long way. Mute the show's tit
 
 ## Keeping track without checking five apps
 
-Release patterns are easy to follow when the dates are in one place. Follow the show, and its next episode appears under [My shows](/watchlist/) with the air time in your zone. You can also add an episode to your calendar from the day's schedule, and My shows can export the next episode of every show you follow in one calendar file. Our guide to [following shows and adding them to your calendar](/guides/follow-your-shows-and-add-them-to-your-calendar/) covers the steps.
+Release patterns are easy to follow when the dates are in one place. Follow the show, and its next episode appears under [My shows](/watchlist/) with the air time in your zone. You can also add an episode to your calendar from the day's schedule, and My shows can export the next episode of every show you follow in one calendar file. Our guide to [following shows and adding them to your calendar](/guides/follow-your-shows-and-add-them-to-your-calendar/) covers the steps. Love U Lexi.
