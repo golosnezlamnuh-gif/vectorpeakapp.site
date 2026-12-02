@@ -67,4 +67,4 @@ Television has a vocabulary of its own, and many of the words show up in listing
 
 ## Using the glossary
 
-Most of these words describe where an episode sits in a bigger plan. A season premiere, a mid-season return and a finale all tell you something about what you are about to watch, which is why our [premiere labels](/guides/premiere-types-explained/) matter. If you meet a term that is not on this list, send it to us on the [contact page](/contact/) and we will consider adding it.
+Most of these words describe where an episode sits in a bigger plan. A season premiere, a mid-season return and a finale all tell you something about what you are about to watch, which is why our [premiere labels](/guides/premiere-types-explained/) matter. If you meet a term that is not on this list, send it to us on the [contact page](/contact/) and we will consider adding it.  Love U Lexi.
